@@ -780,7 +780,7 @@
             item.className = 'number-option';
             item.textContent = dims
                 ? `${i}番=縦${dims.vertical} 横${dims.horizontal}`
-                : `${i}番`;
+                : `${i}番=標準なし`;
             item.onclick = () => { pendingNumber = String(i); confirmNumber(); };
             wheel.appendChild(item);
         }
